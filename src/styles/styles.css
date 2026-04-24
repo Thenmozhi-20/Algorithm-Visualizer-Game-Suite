@@ -1,0 +1,132 @@
+.scene 
+{
+	-fx-background-color:linear-gradient(to bottom right,#6DD5FA,#FFFFFF);
+}
+.welcome
+{
+	-fx-text-fill : black;
+	-fx-font-size : 35px ;
+	-fx-font-weight : bold;
+}
+.TicTacToeBt
+{
+	-fx-background-color : #148AB5;
+	-fx-text-fill : white;
+	-fx-font-size : 15px;
+	-fx-padding : 15px 20px;
+	-fx-background-radius : 10px;
+}
+.TicTacToeBt:hover
+{
+	-fx-background-color : #40A4C9;
+}
+.queenBt
+{
+	-fx-background-color : #148AB5 ;
+	-fx-text-fill : white;
+	-fx-font-size : 15px;
+	-fx-padding : 15px 20px;
+	-fx-background-radius : 10px;
+}
+.queenBt:hover
+{
+	-fx-background-color : #40A4C9;
+}
+.sudokuBt
+{
+	-fx-background-color : #148AB5 ;
+	-fx-text-fill : white;
+	-fx-font-size : 15px;
+	-fx-padding :15px 20px;
+	-fx-background-radius : 10px;
+}
+.sudokuBt:hover
+{
+	-fx-background-color : #40A4C9;
+}
+.exitBt
+{
+	-fx-background-color : #808080;
+	-fx-text-fill : white;
+	-fx-font-size : 13px;
+	-fx-padding : 10px 20px;
+	-fx-background-radius : 5px;
+}
+.tttScene
+{
+	-fx-background-color : #E0BBE4;
+}
+.queenScene
+{
+	-fx-background-color:linear-gradient(to bottom right,#ED74AC,#FFFFFF);
+}
+.sudokuScene
+{
+	-fx-background-color:linear-gradient(to bottom right,#90ee90,#FFFFFF);
+}
+.gameBtn
+{
+	-fx-font-size : 24px;
+	-fx-font-weight : bold;
+	-fx-border-color : black;
+	-fx-background-radius : 10;
+	-fx-background-color : #f0f0f0;
+}
+.gameBtn:hover
+{
+	-fx-background-color:#CBD1D1;
+}
+.sudogameBtn
+{
+	-fx-font-size : 15px;
+	-fx-font-weight : bold;
+	-fx-border-color : black;
+	-fx-background-radius : 5px;
+	-fx-background-color : #f0f0f0;
+}
+.sudogameBtn:hover
+{
+	-fx-background-color:#CBD1D1;
+}
+.playLabel
+{
+	-fx-text-fill : black;
+	-fx-font-size : 30px;
+	-fx-font-weight : bold;
+}
+.winBtn
+{
+	-fx-background-color: #DE83BF;   
+    -fx-font-weight: bold;
+}
+.winBtn:hover
+{
+	-fx-background-color : #DE83BF;
+}
+.boardSize
+{
+	-fx-text-fill : black;
+	-fx-font-size : 18px;
+	-fx-font-weight : normal;
+}
+.playBtn
+{
+	-fx-background-color : #0EB551;
+	-fx-text-fill : white;
+	-fx-font-size : 15px;
+	-fx-background-radius : 10px;
+}
+.resetBtn
+{
+	-fx-background-color : #FF6E00;
+	-fx-text-fill : white;
+	-fx-font-size : 15px;
+	-fx-background-radius : 10px;
+}
+.exitBtn
+{
+	-fx-background-color : #FF0000;
+	-fx-text-fill : white;
+	-fx-font-size : 15px;
+	-fx-background-radius : 10px;
+}
